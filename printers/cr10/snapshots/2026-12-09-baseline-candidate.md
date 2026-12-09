@@ -1,6 +1,6 @@
-# B1 as-found baseline candidate
+# B1 as-found baseline acceptance record
 
-Date 2026-12-09. Status: ready for operator acceptance of bounded scope. This is the observed, uncalibrated starting point, not a validated printing configuration, safety certification, or deployable recovery kit.
+Date 2026-12-09. Status: operator accepted the bounded scope and documented exceptions on 2026-12-09 after synchronizing the candidate at 3907692f483ae7a5a0d3b4c79920f4d377df7cd9. This is the observed, uncalibrated starting point, not a validated printing configuration, safety certification, or deployable recovery kit.
 
 ## Evidence anchors
 
@@ -10,9 +10,9 @@ Date 2026-12-09. Status: ready for operator acceptance of bounded scope. This is
 - [Combined audit](../config/combined-audit.md) and [settings ownership](../../../docs/settings-ownership.md).
 - Latest tested code: a97c3e6a183c41337a7ba7d51685f6aa5cb8e615, clean FW checkout. Private package cr10-i4-review-20261209T202637Z.zip SHA-256 83f6db9efa8b43a1f0f20089a912c3f45e8d09c96c8e39da668e428b130a321c. Twelve tests passed. All six manifest payload members verified, JSON/CSV agree, 39090 records. Compared to previous package: exactly seven corrected saved-mesh records, remaining 39083 identical; seven parser issue records removed. Active saved mesh agrees exactly with 25 resolved grid points.
 
-## Proposed bounded dispositions
+## Accepted bounded dispositions
 
-| Gate | Proposed acceptance scope | Deferred or unproven |
+| Gate | Accepted scope | Deferred or unproven |
 |---|---|---|
 | I1 | Verified as-found selected capture and sanitized index | Complete restoration dependency closure, original editable project, synchronized print telemetry, browser storage, flashed binary |
 | I2 | Original CR-10 generation and known upgrades; operator/config/purchase evidence | Exact part IDs, physical ratings, dimensions, gantry repair and optional hotend/cooling upgrades |
@@ -32,4 +32,4 @@ Date 2026-12-09. Status: ready for operator acceptance of bounded scope. This is
 
 ## Acceptance action
 
-Operator explicitly accepts the bounded dispositions and deferred items before closing I1g/I2/I3 and the bounded I4/A1-A3 gates. B1 then requires a reviewed merge to main and a baseline tag on the exact accepted commit. No merge, tag, printer commands or changes performed by this candidate document.
+Operator explicitly accepted the bounded dispositions and deferred items on 2026-12-09. I1g/I2/I3/I4 and A1-A3 are closed within that scope. Integrate through a merge PR preserving history; tag the exact merged main commit cr10-as-found-2026-12-09. The PR and Git tag provide integration evidence. The accepted evidence remains private, and no printer commands or configuration changes are authorized by this acceptance.
