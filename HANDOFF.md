@@ -26,3 +26,7 @@ P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. I1a initial discovery a
 ## Constraints
 
 Public repo. Never commit credentials, private network details, raw backups or unreviewed captures. No restarts, package updates, SAVE_CONFIG, heating, movement or configuration edits during inventory. No automatic deployment. Physical hardware still requires inspection.
+
+## Review checkpoint
+
+Independent review ZIP verification passed for all 912 captured archive files. Historical recovery report: 8 successes, no missing; three original macro hashes match current copies. See printers/cr10/config/initial-audit.md. Pressure advance origin traced to filament preset and cube G-code line 96. Full-bed mesh commanded by Orca start G-code; no firmware motion override commands in cube. EOF and timeout recorded after last job; physical cause unresolved. Mainsail v2.19.0. New tools/package_evidence.py creates a private review ZIP from explicitly supplied paths, verifies archives, records SHA-256 and Git state; real-machine smoke test pending. Use one ZIP per checkpoint; no automatic newest-file selection or redaction yet.
