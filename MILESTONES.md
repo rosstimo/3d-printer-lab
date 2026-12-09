@@ -13,8 +13,8 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I1f | Review complete | Five ZIPs, 9459 captured file entries reverified; coverage and exceptions documented |
 | I1g | Awaiting operator review | Sanitized acquisition record prepared; bounded exceptions require acceptance |
 | I2 | Bounded inventory ready for review | Original CR-10, stock hotend/fans, purchase history and configuration-derived hardware recorded; exact revisions and unknown physical ratings retained; no photo survey required; gantry repair deferred |
-| I3 | In progress | Preliminary pinned upstream-index.md: five hardware and nine software sources; factory applicability, remaining component references and license review open |
-| I4 | Planned | Comprehensive parameter catalog and inheritance |
+| I3 | Bounded references ready for review | Pinned upstream-index.md; five hardware and eleven software source references, specific option and API docs verified; exact factory revision and flashed binary identity unproven; unreviewed licenses for materials not redistributed |
+| I4 | In progress | I4a offline snapshot JSON/CSV catalog implemented; FW evidence test pending; stored file origins, units, Orca inheritance and job mapping remain open |
 | A1–A3 | Preliminary findings | Repeatable ownership, static and print-specific audits |
 | B1 | Planned | Accepted and tagged as-found baseline |
 | C1–C5, V1, R1 | Planned | See ROADMAP.md |
