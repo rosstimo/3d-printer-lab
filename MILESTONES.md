@@ -12,7 +12,7 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I1e | Accepted with documented exceptions | Eight checkout identities; installed timelapse symlink; firmware version and historical build; flashed binary identity unproven; two firmware warnings |
 | I1f | Review complete | Five ZIPs, 9459 captured file entries reverified; coverage and exceptions documented |
 | I1g | Awaiting operator review | Sanitized acquisition record prepared; bounded exceptions require acceptance |
-| I2 | Procedure prepared | External inspection first; stock/installed/spares/planned hardware; unknowns explicit |
+| I2 | In progress | Purchase history and BTT kit inventory recorded; dual-Z topology constraint identified; physical revisions and 2018 purchase identity pending |
 | I3 | Planned | Version-pinned factory and upstream references |
 | I4 | Planned | Comprehensive parameter catalog and inheritance |
 | A1–A3 | Preliminary findings | Repeatable ownership, static and print-specific audits |
