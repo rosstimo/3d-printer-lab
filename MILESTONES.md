@@ -16,8 +16,13 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I3 | Accepted, bounded | Pinned upstream-index.md; five hardware and eleven software source references, specific option and API docs verified; exact factory revision and flashed binary identity unproven; unreviewed licenses for materials not redistributed |
 | I4 | Accepted, bounded | 39090 rows, 12/12 tests at a97c3e6; zero reported parser issues, seven mesh rows corrected and 39083 unchanged, 25/25 stored/resolved points agree; exact live inheritance and full unit coverage deferred |
 | A1–A3 | Accepted, bounded | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
-| B1 | Operator accepted | snapshots/2026-12-09-baseline-candidate.md; integration evidenced by merge PR and tag cr10-as-found-2026-12-09 |
-| C1–C5, V1, R1 | Planned | See ROADMAP.md |
+| B1 | Accepted and tagged | Merge 53293778abcfebf09fac78cd78ddf09e8e55349d; main/tag independently resolved; FW confirmed tree, ancestry and branch cleanup |
+| C1a | Accepted for build preparation | 9/9 operator checks, three evidence hashes verified; ready/standby; pending SAVE_CONFIG must be reviewed before restart |
+| C1b | Accepted | Build and SD read-back verified; post-flash eight checks PASS, six evidence members verified, 14 configuration hashes unchanged, host/MCU match and warnings cleared |
+| C1c | Accepted | 10/10 basic function and 6/6 homing/travel operator PASS; retain existing mesh geometry; gantry repair deferred |
+| C1 | Accepted, bounded | 33/33 checks; completion record 2026-12-09-c1-completion.md; extruder verification at suitable temperature deferred to calibration |
+| C2 | Next | Thermal and build-surface calibration; C1 integration first |
+| C3–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
 
