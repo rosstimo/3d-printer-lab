@@ -1,26 +1,28 @@
 # Milestones
 
-| ID | Status | Evidence |
+Updated 2026-12-09. See ROADMAP.md for full project scope.
+
+| ID | Status | Evidence / remaining gate |
 |---|---|---|
-| P0 | Accepted 2026-12-09 | Clean workstation checkout at 8105e4cf8895603241e4c22901851d23793bc6fa |
-| I1a | Accepted for initial discovery | Both discovery runs completed; second pair reviewed |
-| I1b | Initial and packaged captures accepted; historical supplement pending | FW 865, CB1 36, Orca reference 8546 captured files; one missing current MCU build file; archive reports PASS. Original backup checksum PASS; selective recovery interrupted by non-regular member |
-| I1c | Accepted for listed-object snapshot only | Six tests passed; six GET requests, 41 objects, no missing objects; snapshot SHA verified; shutdown state and pending calibration recorded |
-| I1d | Planned | Profile resolution and G-code comparison |
-| I1e | In progress | Runtime host/MCU versions and historical build config reviewed; archive-only link recovery tests pending |
-| I1f–I1g | Planned | Coverage and sanitized baseline; printer readiness unresolved |
-| I2–R1 | Planned | See ROADMAP.md |
+| P0 | Accepted | Clean checkout 8105e4cf8895603241e4c22901851d23793bc6fa |
+| I1a | Accepted | FW and CB1 discovery reviewed |
+| I1b | Accepted for selected sources | 865 FW + 36 CB1 + 11 diagnostic files independently verified; 8546 Orca reference files, 1 add-on target verified; historical report 8/8; current build config missing, historical recovered |
+| I1c | Accepted for observed snapshots | All six GET requests and 41/41 objects; pre/post restart comparisons verified; ready at 18:04:12 UTC |
+| I1d | Preliminary audit accepted | Cube profile IDs, PA and mesh commands traced; exact legacy inheritance and complete per-option mapping pending I4 |
+| I1e | Accepted with documented exceptions | Eight checkout identities; installed timelapse symlink; firmware version and historical build; flashed binary identity unproven; two firmware warnings |
+| I1f | Open | Coverage ledger, remaining gaps and explicit exclusions |
+| I1g | Open | Review sanitized software acquisition record |
+| I2 | Planned | Physical installed/stock/spares/planned hardware |
+| I3 | Planned | Version-pinned factory and upstream references |
+| I4 | Planned | Comprehensive parameter catalog and inheritance |
+| A1–A3 | Preliminary findings | Repeatable ownership, static and print-specific audits |
+| B1 | Planned | Accepted and tagged as-found baseline |
+| C1–C5, V1, R1 | Planned | See ROADMAP.md |
 
-A successful acquisition does not establish an accepted printer baseline.
+## Supporting checkpoints
 
-## Review checkpoint, 2026-12-09
+- Seven synthetic tests passed at bb61931bc6836d2bc3090325087a2400f1b879a8; single-ZIP packaging smoke test accepted.
+- Persistent SQLite backup and inventory independently verified; raw DB private.
+- Operator-reported manual power cycle consistent with kernel USB event. Recovery accepted at tested commit 567eda09bbca78131e7b7e3789491064de096fd5. All five preconditions passed; one restart; ready in 6.12 s. Complete startup config and settings unchanged. Temporary PA and mesh reset; saved mesh retained but inactive. See printers/cr10/maintenance/2026-12-09-recovery.md.
 
-I1b historical recovery report complete (8/8); independent verification of 912 archived files passed. I1d initial print-specific ownership audit complete, full inheritance pending. I1e firmware and shutdown provenance partial; kernel diagnostics and add-on versions pending. See printers/cr10/config/initial-audit.md. Review packaging tool implemented, smoke test pending.
-
-## Provenance checkpoint, 2026-12-09
-
-Seven tests passed at bb61931bc6836d2bc3090325087a2400f1b879a8. Single review ZIP independently verified; packaging smoke test accepted. I1e checkout provenance captured for eight repos; kernel evidence confirms USB disconnect and later same-device re-enumeration. Physical cause and operational readiness remain unresolved. Persistent database and complete profile resolution pending.
-
-## Persistent settings checkpoint, 2026-12-09
-
-I1b reference acquisition independently verified (8546 files), add-on symlink target captured (1 file), and consistent SQLite snapshot verified against inventory hash. I1e installed add-on exception explained; operator reports normal manual printer power-off/on, consistent with USB journal. I1c shutdown snapshot remains preserved; readiness recheck pending. I1d exact three legacy CR-10 parent names absent from 7786 packaged JSON profiles; local historical bases retained, inheritance analysis pending. I1f coverage review and I1g sanitized baseline remain open. No credentials or raw database published.
+Software readiness and acquisition success do not establish physical hardware correctness, calibration validity or B1 baseline acceptance.
