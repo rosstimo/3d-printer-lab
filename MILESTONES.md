@@ -14,9 +14,9 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I1g | Awaiting operator review | Sanitized acquisition record prepared; bounded exceptions require acceptance |
 | I2 | Bounded inventory ready for review | Original CR-10, stock hotend/fans, purchase history and configuration-derived hardware recorded; exact revisions and unknown physical ratings retained; no photo survey required; gantry repair deferred |
 | I3 | Bounded references ready for review | Pinned upstream-index.md; five hardware and eleven software source references, specific option and API docs verified; exact factory revision and flashed binary identity unproven; unreviewed licenses for materials not redistributed |
-| I4 | Evidence reviewed; targeted correction pending FW | 39090 rows, 868 matching snapshot rows, 11/11 tests passed at 406a06d; baseline profile candidates complete, four alternative roots unresolved; SAVE_CONFIG multiline fix needs rerun |
-| A1–A3 | Initial combined audit recorded | config/combined-audit.md; motion, PA, retraction, geometry, mesh, flow, start/end and timing findings; broader ownership and precedence review open |
-| B1 | Planned | Accepted and tagged as-found baseline |
+| I4 | Verified for bounded scope; ready for operator acceptance | 39090 rows, 12/12 tests at a97c3e6; zero reported parser issues, seven mesh rows corrected and 39083 unchanged, 25/25 stored/resolved points agree; exact live inheritance and full unit coverage deferred |
+| A1–A3 | Bounded baseline audit ready for acceptance | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
+| B1 | Candidate ready; operator acceptance required | snapshots/2026-12-09-baseline-candidate.md; merge and baseline tag not performed |
 | C1–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
