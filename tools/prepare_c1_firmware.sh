@@ -21,8 +21,8 @@ printf 'Remote build directory: %s\nTarget: %s\n' "$remote" "$target" > "$out/bu
 files=("$out/historical.config" "$out/build.log")
 if (
     set -euo pipefail
-    ssh "$host" "mkdir -m 700 '$remote'"
-    scp "$out/historical.config" "$host:$remote/historical.config"
+    ssh "$host" "mkdir -m 700 '$remote'" || exit 1
+    scp "$out/historical.config" "$host:$remote/historical.config" || exit 1
     ssh "$host" bash -s -- "$remote" "$target" <<'CB1'
 set -euo pipefail
 umask 077
