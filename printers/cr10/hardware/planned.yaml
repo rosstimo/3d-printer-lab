@@ -3,12 +3,12 @@ inventory_complete: false
 components:
   - id: independent-dual-z
     goal: independent Z motor control and automatic gantry alignment
-    status: requested, architecture not selected
+    status: deferred, architecture not selected
     blocker: SKR Mini E3 V3.0 shares one Z driver between two connectors
     prerequisites: verify screw lead, motor identity, coupling and wiring; select five-driver or compatible multi-MCU architecture
   - id: mechanical-z-alignment
     goal: repeatable gantry alignment with existing shared driver
-    status: candidate, investigate before purchasing replacement controller
+    status: deferred, preferred candidate before purchasing replacement controller
     concept: paired frame-referenced alignment stops, reduced-current bounded synchronization and rehoming
     prerequisites: inspect clearance and structural contact points, verify reduced-current bounded motion; three alignment/mesh repetitions and one or two ordinary prints
     design: top versus bottom stops undecided
