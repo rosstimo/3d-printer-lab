@@ -1,3 +1,3 @@
 # Configuration
 
-Reviewed machine-specific files only. Separate `klipper/`, `moonraker/`, `mainsail/`, `orca/` and `host/` as evidence is acquired. Preserve source paths and hashes in manifests; do not deploy from these directories without a separate reviewed procedure. Do not commit unreviewed dumps or credentials. No working configuration captured yet.
+Private stored configuration, resolved settings and runtime captures have been acquired and verified. See [acquisition record](../snapshots/2026-12-09-acquisition.md) and [initial audit](initial-audit.md). Public, deployable configuration files have not yet been prepared. Separate reviewed machine-specific files into klipper, moonraker, mainsail, orca and host directories as appropriate. Preserve source hashes and provenance; do not deploy without a separate reviewed procedure. Never commit unreviewed dumps or credentials.
