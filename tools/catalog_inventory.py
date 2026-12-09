@@ -74,6 +74,8 @@ def cfg_options(text):
         clean = raw.strip()
         if not clean or clean.startswith(("#", ";")) or (saved and set(clean) <= {"-", "="}):
             continue
+        if saved and clean.startswith("DO NOT EDIT THIS BLOCK OR BELOW."):
+            continue
         header = re.fullmatch(r"\[([^\]]+)\]\s*(?:[#;].*)?", clean)
         if header:
             section, last = header[1], None
