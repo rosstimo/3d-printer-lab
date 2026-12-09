@@ -2,7 +2,7 @@
 
 ## Current state (2026-12-09)
 
-P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. Working branch feature/software-inventory. I1 acquisition evidence reviewed; coverage and sanitized baseline still open. Printer recovered to ready at 18:04:12 UTC after operator-executed guarded FIRMWARE_RESTART. No calibration, flashing or configuration changes authorized. See MILESTONES.md for current gates.
+P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. Working branch feature/software-inventory. I1f bounded acquisition coverage review complete. I1g sanitized acquisition record prepared; operator acceptance of documented exceptions pending. Printer recovered to ready at 18:04:12 UTC after operator-executed guarded FIRMWARE_RESTART. No calibration, flashing or configuration changes authorized. See MILESTONES.md for current gates.
 
 ## Accepted evidence
 
@@ -21,9 +21,9 @@ P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. Working branch feature/
 
 ## Next steps
 
-1. I1f coverage review: enumerate remaining gaps and distinguish required capture from later analysis. Browser-local preferences, service overrides/external dependencies, exact firmware build provenance remain bounded exceptions; do not claim all settings acquired.
-2. I1g prepare reviewed sanitized software acquisition record, separate from later B1 calibrated/validated baseline acceptance. Preserve private source archives and hashes; never commit raw captures.
-3. I2 hardware inventory: inspect installed, stock, spare and planned hardware; record unknowns and evidence. No disassembly while powered. 
+1. Review printers/cr10/snapshots/2026-12-09-acquisition.md and accept I1 scope with documented exceptions. All five review ZIP CRC checks and 9459 captured archive entries reverified; historical recovery report 8/8. This is not a deployable restore kit.
+2. I2 hardware inventory: follow procedures/inventory/hardware.md, starting with external inspection and operator-known spare/planned parts. Record unknowns explicitly. No powered disassembly.
+3. Finalize I1 branch integration separately after review.
 4. I3 exact factory references; I4 complete per-option stored/resolved/runtime inventory, historical Orca inheritance and source locations. A1–A3 ownership, static and job audit. B1 acceptance precedes calibration.
 5. Maintain current ready state; normal power-off is permitted by operator. Future recovery is a separate deliberate action, not automatic inventory.
 
