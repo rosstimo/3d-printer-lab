@@ -28,8 +28,31 @@ Operator identifies the original 2017-generation CR-10 and reports no identifica
 | Sonar | [74494cc37e415e7c43e9e497d53fbabc252a5b40](https://github.com/mainsail-crew/sonar/tree/74494cc37e415e7c43e9e497d53fbabc252a5b40) | Captured checkout. |
 | Moonraker-timelapse | [c7fff11e542b95e0e15b8bb1443cea8159ac0274](https://github.com/mainsail-crew/moonraker-timelapse/tree/c7fff11e542b95e0e15b8bb1443cea8159ac0274) | Captured checkout. |
 
-Still open: exact source repository for the captured print-area bed mesh add-on (53451c9dedd331c2ead0fbd0f55ee15c37d41b1f); full historical MCU source commit corresponding to v0.12.0-192-gb7f7b8a3 and flashed-binary identity; native Orca package provenance and historical local profile inheritance. Resolve only as required by I3/I4; keep the original captured material distinct from reference defaults.
+| Print-area bed mesh | [53451c9dedd331c2ead0fbd0f55ee15c37d41b1f](https://github.com/Turge08/print_area_bed_mesh/tree/53451c9dedd331c2ead0fbd0f55ee15c37d41b1f) | Origin confirmed by captured Moonraker update manager configuration. Not included by active printer.cfg. |
+| Historical Klipper MCU | [b7f7b8a346388cc32d80b6e6f60e5fdb4cbd3ce6](https://github.com/Klipper3d/klipper/tree/b7f7b8a346388cc32d80b6e6f60e5fdb4cbd3ce6) | Short hash from reported v0.12.0-192-gb7f7b8a3 resolves upstream; not proof of flashed binary identity. |
+
+Native Orca package provenance and historical local profile inheritance remain open for I4. Keep original captured material distinct from reference defaults.
+
+## Specific verified source files for I4
+
+File existence checked at the pinned commits on 2026-12-09.
+
+| Reference | Intended use |
+|---|---|
+| [2017 CR-10 Klipper example](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/config/printer-creality-cr10-2017.cfg) | Factory-family geometry and mechanical starting point; original AVR controller, not a drop-in config |
+| [SKR Mini E3 V3.0 Klipper example](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/config/generic-bigtreetech-skr-mini-e3-v3.0.cfg) | STM32G0B1 board pin mappings and driver starting point; example bed dimensions not applicable |
+| [Klipper config reference](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/Config_Reference.md) | Option semantics, defaults and units |
+| [Klipper G-code reference](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/G-Codes.md) | Runtime commands and overrides |
+| [Klipper status reference](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/Status_Reference.md) | Observed runtime fields |
+| [Moonraker configuration](https://github.com/Arksine/moonraker/blob/73e8d797660c157ba5740820bef4238c5537e731/docs/configuration.md) | Server options |
+| [Moonraker printer API](https://github.com/Arksine/moonraker/blob/73e8d797660c157ba5740820bef4238c5537e731/docs/external_api/printer.md) | Capture API semantics |
+| [Orca Creality profile index](https://github.com/OrcaSlicer/OrcaSlicer/blob/f2d10a0b5760c142e532e09f26fabd485579234c/resources/profiles/Creality.json) | Packaged reference profile families, not a substitute for missing legacy parents |
+| [Orca PrintConfig source](https://github.com/OrcaSlicer/OrcaSlicer/blob/f2d10a0b5760c142e532e09f26fabd485579234c/src/libslic3r/PrintConfig.cpp) | Option definitions and units |
+
+License references checked: [Creality README](https://github.com/Creality3DPrinting/CR-10/blob/cc66e1d3cf2f4ee3c0f563175c67518c487bbfca/README.md) declares GPLv3 hardware/software and CC BY-SA 4.0 documentation; [Klipper COPYING](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/COPYING) and [Moonraker LICENSE](https://github.com/Arksine/moonraker/blob/73e8d797660c157ba5740820bef4238c5537e731/LICENSE) contain GPLv3; [Orca LICENSE.txt](https://github.com/OrcaSlicer/OrcaSlicer/blob/f2d10a0b5760c142e532e09f26fabd485579234c/LICENSE.txt) contains AGPLv3. Other file-specific terms remain unreviewed; BTT root LICENSE lookup did not resolve. No reference content has been redistributed.
+
+I3 bounded reference collection ready for review. Exact factory production revision and actual flashed binary remain unknown, and precise component manuals can be added when needed. This is not acceptance of hardware or configuration.
 
 ## Next
 
-Use purchase history and captured configuration for remaining I2 identification; no photo survey or disassembly requested. Identify applicable factory-family documents and relevant source files at pinned commits. Record license information for materials selected for retention and any unresolved applicability. No printer motion, heating, configuration changes or gantry repair in this phase. I1g operator acceptance is still pending.
+Proceed to I4 using the captured configuration and pinned references. Use purchase history and captured configuration for any remaining I2 identification; no photo survey or disassembly requested. Record license information for materials selected for retention and any unresolved applicability. No printer motion, heating, configuration changes or gantry repair in this phase. I1g operator acceptance is still pending.
