@@ -66,11 +66,13 @@ def cfg_options(text):
             saved, last = True, None
             continue
         if saved and raw.startswith("#*#"):
-            raw = raw[3:].lstrip(" ")
+            raw = raw[3:]
+            if raw.startswith(" "):
+                raw = raw[1:]
         elif saved:
             continue
         clean = raw.strip()
-        if not clean or clean.startswith(("#", ";")):
+        if not clean or clean.startswith(("#", ";")) or (saved and set(clean) <= {"-", "="}):
             continue
         header = re.fullmatch(r"\[([^\]]+)\]\s*(?:[#;].*)?", clean)
         if header:
@@ -78,7 +80,7 @@ def cfg_options(text):
             if section.startswith("include "):
                 includes.append({"line": line, "pattern": section[8:].strip()})
             continue
-        if raw[:1].isspace() and last is not None and not saved:
+        if raw[:1].isspace() and last is not None:
             last["value"] += "\n" + raw
             last["end_line"] = line
             continue
