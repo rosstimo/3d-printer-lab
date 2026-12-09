@@ -12,3 +12,7 @@
 | I2–R1 | Planned | See ROADMAP.md |
 
 A successful acquisition does not establish an accepted printer baseline.
+
+## Review checkpoint, 2026-12-09
+
+I1b historical recovery report complete (8/8); independent verification of 912 archived files passed. I1d initial print-specific ownership audit complete, full inheritance pending. I1e firmware and shutdown provenance partial; kernel diagnostics and add-on versions pending. See printers/cr10/config/initial-audit.md. Review packaging tool implemented, smoke test pending.
