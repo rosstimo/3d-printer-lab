@@ -1,5 +1,9 @@
 # Handoff
 
+## C2 initiation (2026-12-09)
+
+Main confirmed at 0bea0ab3e3e74625167930fcd7038e7feee1ca0d; C1 accepted 33/33 and merged. Annotated B1 tag independently resolves to 53293778abcfebf09fac78cd78ddf09e8e55349d, unchanged. C2 started on feature/c2-thermal-surface. Follow procedures/calibration/c2-thermal-surface.md and private copy of c2-observations.md. First run tools/capture_c2.sh on FW for before stage; no printer writes. After successful preservation, supervised Mainsail thermal PID 210/60 (prior PLA+ job), basic warm extrusion, manual tramming, ten-sample probe repeatability, Z offset and full default mesh. Verify each deliberate save, capture thermal/offset/after, review one ZIP. Capture helper not yet tested on FW/CB1; no calibration performed. Keep existing per-print mesh, travel/offset geometry (except calibrated Z offset), firmware and slicer; gantry repair deferred. No inventory recapture or upgrades. Operator controls all physical actions.
+
 ## Current state (2026-12-09)
 
 **Latest disposition:** C1 technically accepted; 33/33 bounded checks passed (9 inspection, 8 firmware verification, 10 basic function, 6 homing/travel). See printers/cr10/maintenance/2026-12-09-c1-completion.md. Operator verified configured maximum X/Y accessibility, clearance, probe landing and remaining mesh area. Zero configured margin at far corner is retained, not an assertion of measured spare travel. No geometry change, calibration or gantry repair. C2 next: thermal control, surface/tramming, probe and Z offset, then mesh; extruder functional verification at appropriate temperature. Keep existing per-print mesh and private evidence. Use one authenticated SSH session when needed, visible stage messages, one ZIP per review. C1 branch ready for integration review; B1 tag immutable.

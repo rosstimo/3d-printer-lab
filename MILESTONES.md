@@ -21,7 +21,9 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | C1b | Accepted | Build and SD read-back verified; post-flash eight checks PASS, six evidence members verified, 14 configuration hashes unchanged, host/MCU match and warnings cleared |
 | C1c | Accepted | 10/10 basic function and 6/6 homing/travel operator PASS; retain existing mesh geometry; gantry repair deferred |
 | C1 | Accepted, bounded | 33/33 checks; completion record 2026-12-09-c1-completion.md; extruder verification at suitable temperature deferred to calibration |
-| C2 | Next | Thermal and build-surface calibration; C1 integration first |
+| C2 | In progress | C1 merged at 0bea0ab3; procedure and focused capture helper prepared; preservation and machine calibration pending |
+| C2a | Next | Pre-calibration config preservation and idle/readiness check |
+| C2b–C2h | Pending | PID, extrusion, tramming, probe repeatability, Z offset, mesh and final comparison |
 | C3–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
