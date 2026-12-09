@@ -2,6 +2,8 @@
 
 ## Current state (2026-12-09)
 
+**Latest disposition (supersedes historical entries below):** operator accepted B1 and all documented bounded I1g/I2/I3/I4/A1-A3 exceptions after FW synchronized at 3907692f483ae7a5a0d3b4c79920f4d377df7cd9. The acceptance record is printers/cr10/snapshots/2026-12-09-baseline-candidate.md. Close feature/software-inventory through a history-preserving PR merge and tag the merged commit cr10-as-found-2026-12-09; confirm tag and clean main on FW before branch cleanup. Latest tested code remains a97c3e6a183c41337a7ba7d51685f6aa5cb8e615 (12/12 tests, 39090 inventory rows, 25/25 mesh points). Subsequent changes are documentation only. Next phase: C1 basic checks and maintenance sequencing in a new thread. Review host/MCU mismatch and probe clearance before calibration; keep gantry repair deferred, do not automatically flash, heat, home, change config or calibrate. Keep private captures in place. No additional inventory acquisition required. B1 is evidence acceptance, not a validated print configuration or full restore kit.
+
 P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. Working branch feature/software-inventory. I1f bounded acquisition coverage review complete. I1g sanitized acquisition record prepared; operator acceptance of documented exceptions pending. Printer recovered to ready at 18:04:12 UTC after operator-executed guarded FIRMWARE_RESTART. No calibration, flashing or configuration changes authorized. See MILESTONES.md for current gates.
 
 ## Accepted evidence
