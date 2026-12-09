@@ -4,15 +4,20 @@ components:
   - id: frame
     model: Creality CR-10
     revision: null
+    purchased: '2017-12-11'
+    asin: B0716C9RZG
     evidence: user-reported
   - id: main-controller
     manufacturer: BigTreeTech
     model: SKR Mini E3 V3.0
-    evidence: prior configuration, physical verification pending
+    purchased: '2024-05-13'
+    evidence: operator-confirmed kit and configuration, physical revision pending
   - id: host
     manufacturer: BigTreeTech
-    model: CB1
-    evidence: prior host session, physical verification pending
+    model: BTT Pi V1.2
+    purchased: '2024-05-13'
+    evidence: operator reports BTT Pi, exact revision from matching kit listing; physical label pending
+    notes: CB1 software identity does not prove separate module
   - id: bed-probe
     model: BLTouch
     revision: null
@@ -27,6 +32,10 @@ components:
     model: null
   - id: z-drive
     model: null
+    lead_screw_count: 2
+    control: shared Z driver
+    evidence: operator reported and captured configuration
+    notes: slight mismatch reported; screw lead, wiring and motor identity pending
   - id: build-surface
     model: null
   - id: accelerometer
@@ -39,3 +48,9 @@ components:
     model: null
   - id: fans
     model: null
+  - id: tft-display
+    manufacturer: BigTreeTech
+    model: TFT35 SPI V2.1
+    purchased: '2024-05-13'
+    status: connected to Pi, unconfigured
+    evidence: operator and matching kit listing; revision pending
