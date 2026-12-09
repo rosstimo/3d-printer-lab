@@ -10,7 +10,7 @@ components:
     goal: repeatable gantry alignment with existing shared driver
     status: candidate, investigate before purchasing replacement controller
     concept: paired frame-referenced alignment stops, reduced-current bounded synchronization and rehoming
-    prerequisites: characterize drift, verify equal drive leads, measure clearance and structural load paths, validate safe current and motion procedure
+    prerequisites: inspect clearance and structural contact points, verify reduced-current bounded motion; three alignment/mesh repetitions and one or two ordinary prints
     design: top versus bottom stops undecided
   - id: filament-sensor-integration
     component_ref: filament-sensor
