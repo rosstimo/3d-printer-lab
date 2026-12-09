@@ -12,7 +12,7 @@ Retrieved 2026-12-09. The following GitHub refs resolved to the listed commits. 
 | TFT35 SPI V2.1 | [4485281d6c91e4b84f09aab9b3390adb087814e3](https://github.com/bigtreetech/TFT35-SPI/tree/4485281d6c91e4b84f09aab9b3390adb087814e3) | Use v2/Hardware; connected but not configured. |
 | SFS V2.0 | [cfacc9a9630255bf735c1696e6a52b10a89cb8ba](https://github.com/bigtreetech/smart-filament-detection-module/tree/cfacc9a9630255bf735c1696e6a52b10a89cb8ba) | Owned, disconnected; exact label pending. |
 
-Original CR-10 factory reference is provisional until physical identification or period-specific documentation is available. A factory source repository may reflect a different production revision. Do not import stock hardware or firmware defaults into the installed inventory. BLTouch revision, dual-Z retrofit manufacturer, hotend, extruder, power supply and other installed equipment remain unidentified or partially identified; add their references after I2 inspection.
+Operator identifies the original 2017-generation CR-10 and reports no identification labels. Treat the pinned factory source as a family reference; exact production revision remains unknown. A factory source repository may reflect a different production revision. Do not import stock hardware or firmware defaults into the installed inventory. BLTouch revision, dual-Z retrofit manufacturer, hotend, extruder, power supply and other installed equipment remain unidentified or partially identified; add specific references only when purchase or configuration evidence supports identification. Hotend and fans are confirmed stock by the operator.
 
 ## Software
 
@@ -32,4 +32,4 @@ Still open: exact source repository for the captured print-area bed mesh add-on 
 
 ## Next
 
-Finish external I2 inventory, then identify applicable factory documents, hardware revisions and relevant source files at pinned commits. Record license information for materials selected for retention and any unresolved applicability. No printer motion, heating, configuration changes or gantry repair in this phase. I1g operator acceptance is still pending.
+Use purchase history and captured configuration for remaining I2 identification; no photo survey or disassembly requested. Identify applicable factory-family documents and relevant source files at pinned commits. Record license information for materials selected for retention and any unresolved applicability. No printer motion, heating, configuration changes or gantry repair in this phase. I1g operator acceptance is still pending.
