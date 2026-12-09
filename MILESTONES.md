@@ -19,7 +19,7 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | B1 | Accepted and tagged | Merge 53293778abcfebf09fac78cd78ddf09e8e55349d; main/tag independently resolved; FW confirmed tree, ancestry and branch cleanup |
 | C1a | Accepted for build preparation | 9/9 operator checks, three evidence hashes verified; ready/standby; pending SAVE_CONFIG must be reviewed before restart |
 | C1b | Accepted | Build and SD read-back verified; post-flash eight checks PASS, six evidence members verified, 14 configuration hashes unchanged, host/MCU match and warnings cleared |
-| C1c | In progress | Supervised basic functional checks and probe reach disposition pending; gantry repair deferred |
+| C1c | In progress | 10/10 basic functional checks operator PASS; successful homing confirmation and physical probe reach disposition pending; gantry repair deferred |
 | C2–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
