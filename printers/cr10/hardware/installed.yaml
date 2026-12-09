@@ -1,8 +1,9 @@
 printer_id: cr10
-verification: pending
+verification: operator and configuration based; exact physical revisions not verified
 components:
   - id: frame
-    model: Creality CR-10
+    model: Creality CR-10 (original 2017 generation)
+    identification_label: absent
     revision: null
     purchased: '2017-12-11'
     asin: B0716C9RZG
@@ -23,15 +24,26 @@ components:
     revision: null
     evidence: user-reported
   - id: hotend
-    model: null
+    model: original CR-10 stock hotend
+    evidence: operator-confirmed; exact part number unknown
   - id: extruder
     model: null
+    configured_rotation_distance_mm: 33.5
+    configured_filament_diameter_mm: 1.75
+    evidence: captured Klipper settings; physical drive model unknown
   - id: nozzle
     model: null
+    configured_diameter_mm: 0.4
+    evidence: captured Klipper settings; actual diameter and material unverified
   - id: steppers
     model: null
+    configured_driver: TMC2209
+    configured_microsteps: 16
+    configured_y_rotation_distance_mm: 40
+    evidence: captured Klipper settings; motor ratings unknown
   - id: z-drive
     model: null
+    configured_rotation_distance_mm: 8
     lead_screw_count: 2
     control: shared Z driver
     evidence: operator reported and captured configuration
@@ -48,10 +60,18 @@ components:
     model: null
   - id: heaters
     model: null
+    configured_hotend_max_temp_c: 250
+    configured_bed_max_temp_c: 130
+    evidence: captured Klipper limits, not hardware ratings
   - id: temperature-sensors
     model: null
+    configured_hotend_sensor: EPCOS 100K B57560G104F
+    configured_bed_sensor: ATC Semitec 104GT-2
+    evidence: captured Klipper settings; physical sensor identity unverified
   - id: fans
-    model: null
+    model: original CR-10 stock fans
+    configured_functions: [controller, nozzle_cooling, part_cooling]
+    evidence: operator-confirmed stock fans and captured Klipper settings; exact ratings unknown
   - id: tft-display
     manufacturer: BigTreeTech
     model: TFT35 SPI V2.1
