@@ -1,0 +1,41 @@
+printer_id: cr10
+verification: pending
+components:
+  - id: frame
+    model: Creality CR-10
+    revision: null
+    evidence: user-reported
+  - id: main-controller
+    manufacturer: BigTreeTech
+    model: SKR Mini E3 V3.0
+    evidence: prior configuration, physical verification pending
+  - id: host
+    manufacturer: BigTreeTech
+    model: CB1
+    evidence: prior host session, physical verification pending
+  - id: bed-probe
+    model: BLTouch
+    revision: null
+    evidence: user-reported
+  - id: hotend
+    model: null
+  - id: extruder
+    model: null
+  - id: nozzle
+    model: null
+  - id: steppers
+    model: null
+  - id: z-drive
+    model: null
+  - id: build-surface
+    model: null
+  - id: accelerometer
+    model: null
+  - id: power-supply
+    model: null
+  - id: heaters
+    model: null
+  - id: temperature-sensors
+    model: null
+  - id: fans
+    model: null

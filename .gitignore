@@ -1,0 +1,17 @@
+# Local-only material (not a security boundary)
+.env
+.env.*
+secrets/
+private/
+raw-captures/
+*.key
+*.pem
+*.tar.gz
+*.zip
+*.log
+*.gcode
+*.3mf
+*.sqlite*
+__pycache__/
+.venv/
+.pytest_cache/
