@@ -30,3 +30,11 @@ Public repo. Never commit credentials, private network details, raw backups or u
 ## Review checkpoint
 
 Independent review ZIP verification passed for all 912 captured archive files. Historical recovery report: 8 successes, no missing; three original macro hashes match current copies. See printers/cr10/config/initial-audit.md. Pressure advance origin traced to filament preset and cube G-code line 96. Full-bed mesh commanded by Orca start G-code; no firmware motion override commands in cube. EOF and timeout recorded after last job; physical cause unresolved. Mainsail v2.19.0. New tools/package_evidence.py creates a private review ZIP from explicitly supplied paths, verifies archives, records SHA-256 and Git state; real-machine smoke test pending. Use one ZIP per checkpoint; no automatic newest-file selection or redaction yet.
+
+## Provenance review checkpoint (2026-12-09)
+
+Review bundle at tested commit bb61931bc6836d2bc3090325087a2400f1b879a8 independently passed ZIP CRC and both manifest SHA-256 checks; clean tree; seven synthetic tests passed. Packaging smoke test accepted (explicit selection, no automatic redaction).
+
+Kernel recorded USB disconnect Dec 7 21:51:22 UTC, matching previously captured Klipper/Moonraker shutdown; same MCU re-enumerated Dec 9 16:33:18 UTC. Persistent serial link present at capture. Physical cause unknown, power-off plausible. No firmware mismatch causal claim. USB VID/PID 1d50:614e matches historical build. Retained shutdown snapshot already captured; readiness not yet rechecked.
+
+Full checkout provenance is in printers/cr10/reference/software-versions.md. Moonraker has untracked moonraker/components/timelapse.py; capture its content/target before assuming checkout fully represents install. Next: consistent private SQLite backup and schema/coverage inventory, packaged Orca JSON reference bytes, then complete settings inventory. Keep database bytes private, no service restart or config change during this checkpoint.
