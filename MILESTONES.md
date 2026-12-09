@@ -17,8 +17,8 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I4 | Accepted, bounded | 39090 rows, 12/12 tests at a97c3e6; zero reported parser issues, seven mesh rows corrected and 39083 unchanged, 25/25 stored/resolved points agree; exact live inheritance and full unit coverage deferred |
 | A1–A3 | Accepted, bounded | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
 | B1 | Accepted and tagged | Merge 53293778abcfebf09fac78cd78ddf09e8e55349d; main/tag independently resolved; FW confirmed tree, ancestry and branch cleanup |
-| C1a | In progress | Cold inspection, powered idle checks, focused preflight and historical MCU build review pending; procedures/maintenance/c1-basic-checks.md |
-| C1b | Planned | Match MCU to pinned installed host; build and explicit flash review pending, retain configuration |
+| C1a | Accepted for build preparation | 9/9 operator checks, three evidence hashes verified; ready/standby; pending SAVE_CONFIG must be reviewed before restart |
+| C1b | In progress | Historical hardware build options verified; isolated build and exact pending settings review next; no flash authorization |
 | C1c | Planned | Controlled endstop, probe, motion, heater-response and travel checks; gantry repair deferred |
 | C2–C5, V1, R1 | Planned | See ROADMAP.md |
 
