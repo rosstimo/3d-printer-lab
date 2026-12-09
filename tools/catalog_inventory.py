@@ -222,6 +222,27 @@ def match_job_profiles(settings, chains):
     return matches
 
 
+
+def compare_job_profiles(settings, matches, chains):
+    """Show literal job/profile evidence side by side, not inferred equality."""
+    roots = {root for match in matches for root in match["exact_name_candidates"]}
+    result = []
+    for chain in chains:
+        if chain["root"] not in roots:
+            continue
+        for row in settings:
+            candidate = chain["overlay"].get(row["option"])
+            if candidate is None:
+                continue
+            result.append({"job_line": row["line"], "option": row["option"],
+                           "job_layer": row["layer"], "job_value": row["value"],
+                           "profile_root": chain["root"], "chain_state": chain["state"],
+                           "candidate_value": candidate["value"],
+                           "candidate_origin": candidate["origin"],
+                           "comparison": "literal_string_equal" if row["value"] == candidate["value"]
+                           else "different_representation_or_value"})
+    return result
+
 def unit_for(component, section, option):
     # Only explicitly reviewed, unambiguous keys. No guessed conversions.
     if component == "klipper":
@@ -273,6 +294,7 @@ def build(inputs):
     profiles = profile_index(archive_files(inputs["fw"]["path"]), "fw", issues)
     profiles += profile_index(archive_files(inputs["orca_reference"]["path"]), "orca_reference", issues)
     chains = profile_chains(profiles)
+    profile_hashes = {p["source"] + ":" + p["member"]: p["sha256"] for p in profiles}
     for p in profiles:
         if p["source"] != "fw":
             continue
@@ -288,6 +310,7 @@ def build(inputs):
                          "section": chain["name"], "option": option, "value": setting["value"],
                          "source": setting["origin"].split(":", 1)[0],
                          "member": setting["origin"].split(":", 1)[1],
+                         "member_sha256": profile_hashes[setting["origin"]],
                          "line": None, "source_pointer": pointer(option),
                          "profile_root": chain["root"], "chain_state": chain["state"]})
     jobs = []
@@ -302,6 +325,8 @@ def build(inputs):
         job = gcode_inventory(raw.decode("utf-8", errors="strict"))
         job.update(member=member, sha256=sha(raw), source_path=job_members.get(member),
                    profile_matches=match_job_profiles(job["settings"], chains))
+        job["profile_comparisons"] = compare_job_profiles(
+            job["settings"], job["profile_matches"], chains)
         jobs.append(job)
         for setting in job["settings"]:
             rows.append({**setting, "component": "orca", "section": member,
@@ -348,7 +373,9 @@ def main():
     summary = {k: report[k] for k in ("counts", "issues", "limitations")}
     summary.update(profile_chains=Counter(p["state"] for p in report["profile_chains"]),
                    jobs=[{"member": j["member"], "sha256": j["sha256"],
-                          "settings": len(j["settings"]), "commands": j["command_counts"]}
+                          "settings": len(j["settings"]), "commands": j["command_counts"],
+                          "profile_matches": j["profile_matches"],
+                          "profile_comparisons": len(j["profile_comparisons"])}
                          for j in report["jobs"]])
     with (args.output / "summary.json").open("x") as stream:
         json.dump(summary, stream, indent=2)
