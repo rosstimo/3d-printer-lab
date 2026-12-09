@@ -16,3 +16,7 @@ A successful acquisition does not establish an accepted printer baseline.
 ## Review checkpoint, 2026-12-09
 
 I1b historical recovery report complete (8/8); independent verification of 912 archived files passed. I1d initial print-specific ownership audit complete, full inheritance pending. I1e firmware and shutdown provenance partial; kernel diagnostics and add-on versions pending. See printers/cr10/config/initial-audit.md. Review packaging tool implemented, smoke test pending.
+
+## Provenance checkpoint, 2026-12-09
+
+Seven tests passed at bb61931bc6836d2bc3090325087a2400f1b879a8. Single review ZIP independently verified; packaging smoke test accepted. I1e checkout provenance captured for eight repos; kernel evidence confirms USB disconnect and later same-device re-enumeration. Physical cause and operational readiness remain unresolved. Persistent database and complete profile resolution pending.
