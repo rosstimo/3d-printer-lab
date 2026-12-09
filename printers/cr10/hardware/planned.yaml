@@ -18,4 +18,7 @@ components:
   - id: tft-display-integration
     component_ref: tft-display
     status: candidate, connected but unconfigured
-
+  - id: hotend-and-cooling-upgrade
+    goal: improve original hotend and cooling assembly
+    status: optional future upgrade, not selected or authorized for purchase
+    evidence: operator reports stock hotend and fans are poor candidates for long-term use
