@@ -18,8 +18,8 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | A1–A3 | Accepted, bounded | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
 | B1 | Accepted and tagged | Merge 53293778abcfebf09fac78cd78ddf09e8e55349d; main/tag independently resolved; FW confirmed tree, ancestry and branch cleanup |
 | C1a | Accepted for build preparation | 9/9 operator checks, three evidence hashes verified; ready/standby; pending SAVE_CONFIG must be reviewed before restart |
-| C1b | Build accepted; installation pending | Build PASS at 8c70a387; seven evidence members verified, dictionary contains both missing features. Pending test mesh preserved; explicit disposition, config backup, deliberate flash and post-flash checks remain |
-| C1c | Planned | Controlled endstop, probe, motion, heater-response and travel checks; gantry repair deferred |
+| C1b | Accepted | Build and SD read-back verified; post-flash eight checks PASS, six evidence members verified, 14 configuration hashes unchanged, host/MCU match and warnings cleared |
+| C1c | In progress | Supervised basic functional checks and probe reach disposition pending; gantry repair deferred |
 | C2–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
