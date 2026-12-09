@@ -117,4 +117,3 @@ tail -n 35 "$out/build.log"
 python3 -B tools/package_evidence.py --output "$zip" "${files[@]}"
 sha256sum "$zip"
 thunar "$HOME/Downloads"
-
