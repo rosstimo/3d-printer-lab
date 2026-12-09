@@ -10,9 +10,9 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I1c | Accepted for observed snapshots | All six GET requests and 41/41 objects; pre/post restart comparisons verified; ready at 18:04:12 UTC |
 | I1d | Preliminary audit accepted | Cube profile IDs, PA and mesh commands traced; exact legacy inheritance and complete per-option mapping pending I4 |
 | I1e | Accepted with documented exceptions | Eight checkout identities; installed timelapse symlink; firmware version and historical build; flashed binary identity unproven; two firmware warnings |
-| I1f | Open | Coverage ledger, remaining gaps and explicit exclusions |
-| I1g | Open | Review sanitized software acquisition record |
-| I2 | Planned | Physical installed/stock/spares/planned hardware |
+| I1f | Review complete | Five ZIPs, 9459 captured file entries reverified; coverage and exceptions documented |
+| I1g | Awaiting operator review | Sanitized acquisition record prepared; bounded exceptions require acceptance |
+| I2 | Procedure prepared | External inspection first; stock/installed/spares/planned hardware; unknowns explicit |
 | I3 | Planned | Version-pinned factory and upstream references |
 | I4 | Planned | Comprehensive parameter catalog and inheritance |
 | A1–A3 | Preliminary findings | Repeatable ownership, static and print-specific audits |
