@@ -20,3 +20,7 @@ I1b historical recovery report complete (8/8); independent verification of 912 a
 ## Provenance checkpoint, 2026-12-09
 
 Seven tests passed at bb61931bc6836d2bc3090325087a2400f1b879a8. Single review ZIP independently verified; packaging smoke test accepted. I1e checkout provenance captured for eight repos; kernel evidence confirms USB disconnect and later same-device re-enumeration. Physical cause and operational readiness remain unresolved. Persistent database and complete profile resolution pending.
+
+## Persistent settings checkpoint, 2026-12-09
+
+I1b reference acquisition independently verified (8546 files), add-on symlink target captured (1 file), and consistent SQLite snapshot verified against inventory hash. I1e installed add-on exception explained; operator reports normal manual printer power-off/on, consistent with USB journal. I1c shutdown snapshot remains preserved; readiness recheck pending. I1d exact three legacy CR-10 parent names absent from 7786 packaged JSON profiles; local historical bases retained, inheritance analysis pending. I1f coverage review and I1g sanitized baseline remain open. No credentials or raw database published.
