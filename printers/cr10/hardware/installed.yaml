@@ -35,7 +35,11 @@ components:
     lead_screw_count: 2
     control: shared Z driver
     evidence: operator reported and captured configuration
-    notes: slight mismatch reported; screw lead, wiring and motor identity pending
+    retrofit_purchased: '2018-03-16'
+    retrofit_asin: B0754NNM9G
+    original_side: left
+    added_side: right
+    notes: right side measurably higher after returning home following prints, especially tall prints; operator manually adjusts gantry and retrams bed; actual lead and cause unverified
   - id: build-surface
     model: null
   - id: accelerometer
