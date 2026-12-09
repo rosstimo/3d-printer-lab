@@ -1,9 +1,19 @@
 printer_id: cr10
-factory_variant: null
-verification: pending
+factory_variant: original Creality CR-10 (2017 generation)
+verification: operator identification and purchase history; exact production revision unknown
+identification_label: absent
+nominal_print_volume_mm: [300, 300, 400]
+volume_evidence: original CR-10 family reference and captured Orca profile
 components:
   - id: z-drive
     lead_screw_count: 1
     side: left
     evidence: operator-reported original printer configuration
-    verification: exact factory variant and part numbers pending
+    verification: exact factory part numbers unknown
+
+  - id: hotend
+    model: original CR-10 stock hotend
+    evidence: operator confirms still installed
+  - id: fans
+    model: original CR-10 stock fans
+    evidence: operator confirms still installed
