@@ -2,23 +2,27 @@
 
 ## Current state
 
-P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. I1a initial discovery accepted. I1b stored-file capture accepted for selected available sources based on user-side archive verification and independent manifest/report consistency review; actual archives remain local. I1b supplementary sources and I1c runtime capture in progress on feature/software-inventory.
+P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. I1a initial discovery accepted. I1b initial stored files and packaged reference capture verified by user-side tests/reports; original archives remain private. I1c point-in-time runtime snapshot accepted for listed objects, but printer state is shutdown, not an operational baseline. I1e historical MCU provenance partially recovered.
 
 ## Evidence reviewed (2026-12-09)
 
-- OrcaSlicer package orca-slicer-bin 2.3.1-7. 865 files captured, 40 directories, no reported exceptions. Current and backup user trees have identical file names and SHA-256 hashes for all 29 files. Packaged resources discovered under /opt/orca-slicer/resources/profiles; package lists 7786 JSON profiles. Capture packaged defaults separately.
-- CB1: 36 captured files, 4 directories, one missing current MCU build .config. Klipper checkout v0.14.0-8-gf7e0207c; Moonraker checkout v0.11.0-11-g73e8d79. Loaded process/MCU versions still pending.
-- Current printer.cfg matches the last two December 4 backups; the earliest December 4 backup matches historical staged printer.cfg. Three distinct content hashes in the sequence. Controller config matches staged historical copy.
-- Historical staging symlinks for Mainsail, print-area mesh and timelapse resolve to live files. Do not treat these as original historical content; extract original targets from original backup.
-- Original archive member listing contains Klipper .config, autoconf.h, klipper.bin, klipper.elf, klipper.dict, original macro targets and earlier calibration G-code. Verify the original checksum before recovery. Historical build is not evidence of currently flashed firmware.
+- OrcaSlicer package 2.3.1-7. Initial capture 865 files, 40 directories, no exceptions. Packaged reference capture 8546 files, 261 directories, no exceptions. Original archives not independently rehashed here.
+- CB1 initial capture 36 files, 4 directories, missing current MCU build .config. Original archive checksum verified on workstation. Historical staging symlinks for Mainsail, print-area mesh and timelapse resolve to live targets; not proof of original historical content.
+- All six synthetic tests passed at 04fde004e82f46583539e355c959e167a845e776. Runtime snapshot hash verified; all six GET requests and all 41 listed objects returned successfully.
+- Runtime Klipper host v0.14.0-8-gf7e0207c; Moonraker v0.11.0-11-g73e8d79; last reported MCU v0.12.0-192-gb7f7b8a3. Two deprecated MCU feature warnings. MCU reported stm32g0b1xx at 64 MHz. Historical build config matches MCU family, clock and USB interface, with 8 KiB bootloader offset and 8 MHz reference; does not establish flashed binary identity.
+- Klipper shutdown: lost MCU communication; last recorded cube job complete. Preserve logs and retained state before troubleshooting or restart. No cause established. Runtime values are retained host state, not live hardware measurements.
+- Startup config contains 35 sections / 157 option entries; resolved settings contain 38 sections / 359 entries (202 additional section/key pairs). Additional entries include defaults and derived values, not necessarily independent parameters.
+- Pressure advance startup 0.0 vs last reported runtime 0.569; source not yet traced. Saved bed mesh differs from runtime mesh; save_config_pending true. Do not SAVE_CONFIG during as-found acquisition. Neither START_PRINT nor END_PRINT nor print-area mesh macro appears in loaded config; disk file existence is not proof of activation.
+- Historical selective extraction stopped at a non-regular archive member. New archive-only link resolver and synthetic test added; tests and real archive recovery pending. Preserve partial output.
 
 ## Next steps
 
-1. Test GET-only Moonraker snapshot tool (synthetic tests and actual printer host), capture exposed runtime state, loaded config, server config and database namespace inventory. No G-code or writes.
-2. Capture installed packaged Orca profiles; recover selected historical files from the verified original archive. Preserve originals and review omissions.
-3. Capture consistent database preferences, diagnostic logs, software provenance and selected print jobs; review actual settings and dependencies.
-4. Keep all raw evidence local; review sanitized copies before publishing. No calibration before baseline acceptance.
+1. Run all synthetic tests and recover historical regular-file bytes through archive-only link resolution. Record link chain, errors and hashes.
+2. Preserve diagnostic logs, actual selected config contents and prior cube G-code before any restart. Review local evidence for secrets before sharing.
+3. Capture consistent persistent preferences, add-on versions and remaining firmware provenance. Build parameter inventory and inspect Orca inheritance and exact G-code.
+4. Document shutdown separately from settings baseline; restore printer readiness only after retained evidence has been captured and physical cause checked.
+5. Review sanitized artifacts before publishing. No calibration before baseline acceptance.
 
 ## Constraints
 
-Public repo. Never commit credentials, private network details, raw backups or unreviewed captures. No service restarts, package updates, heating, movement or configuration edits during inventory. No automatic deployment. Physical hardware still requires inspection.
+Public repo. Never commit credentials, private network details, raw backups or unreviewed captures. No restarts, package updates, SAVE_CONFIG, heating, movement or configuration edits during inventory. No automatic deployment. Physical hardware still requires inspection.
