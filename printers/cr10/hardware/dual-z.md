@@ -1,0 +1,9 @@
+# Dual Z as-found and planned architecture
+
+Operator reports two lead screws driven together and slight mismatch between sides. Exact screw lead, motor type, wiring (splitter versus separate parallel sockets), mechanical coupling and magnitude of mismatch not yet verified. Captured Klipper configuration defines one stepper_z and one TMC2209 Z driver; rotation_distance 8 mm, configured driver current 0.580 A. This does not establish individual motor current or matching screw pitches.
+
+SKR Mini E3 V3.0 provides two parallel Z sockets on one driver, not two independently controlled drivers. See [board documentation](https://github.com/bigtreetech/docs/blob/master/docs/SKR%20MINI%20E3.md), [pin diagram](https://gadgetangel.org/build/electrical/images/SKR_mini_E3_V3.0_Color_PIN_diagram_300.pdf), and [Klipper reference config](https://github.com/Klipper3d/klipper/blob/master/config/generic-bigtreetech-skr-mini-e3-v3.0.cfg).
+
+Goal: independent gantry alignment using BLTouch and Klipper stepper_z1, z_tilt, Z_TILT_ADJUST. Requires independently driven Z motors and verified geometry. Compare a replacement board with at least five drivers against adding a secondary controller. For multi-MCU homing, both Z steppers must share one MCU; a secondary controller could drive both Z motors, or free the existing extruder driver by moving the extruder to a secondary MCU. An added external driver on the existing MCU is another engineering option only after pin/resource/voltage verification. No topology or new purchase selected.
+
+References: [Klipper z_tilt](https://www.klipper3d.org/Config_Reference.html#z_tilt), [multi-MCU homing constraints](https://www.klipper3d.org/Multi_MCU_Homing.html). Verify whether mismatch is initial gantry alignment or actual lead/drive mismatch; tilt correction does not fix incompatible screw lead or mechanical binding. Preserve as-found baseline before upgrade. No hardware or config changes made.
