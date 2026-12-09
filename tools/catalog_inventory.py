@@ -206,6 +206,22 @@ def gcode_inventory(text):
             "config_markers": markers, "config_block_unclosed": block}
 
 
+def match_job_profiles(settings, chains):
+    keys = {"printer_settings_id": "machine", "print_settings_id": "process",
+            "filament_settings_id": "filament"}
+    matches = []
+    for row in settings:
+        if row["option"] not in keys:
+            continue
+        kind = keys[row["option"]]
+        value = row["value"].strip().strip('"')
+        candidates = [p["root"] for p in chains if p["kind"] == kind
+                      and p["name"] == value]
+        matches.append({"line": row["line"], "option": row["option"], "value": row["value"],
+                        "kind": kind, "exact_name_candidates": candidates})
+    return matches
+
+
 def unit_for(component, section, option):
     # Only explicitly reviewed, unambiguous keys. No guessed conversions.
     if component == "klipper":
@@ -275,14 +291,17 @@ def build(inputs):
                          "line": None, "source_pointer": pointer(option),
                          "profile_root": chain["root"], "chain_state": chain["state"]})
     jobs = []
+    with tarfile.open(inputs["diagnostics"]["path"], "r:gz") as archive:
+        manifest = json.load(archive.extractfile("manifest.json"))
+    job_members = {r["member"]: r["source_path"] for r in manifest["entries"]
+                   if r["status"] in ("captured", "captured_changed_during_read")
+                   and r["source_path"].lower().endswith(".gcode")}
     for member, raw in archive_files(inputs["diagnostics"]["path"]):
-        if not member.endswith(".gcode") and "cube" not in member.lower():
-            continue
-        # A capture label without a filename can still be identified from its manifest below.
-        if not member.endswith(".gcode") and b"G28" not in raw:
+        if member not in job_members and not member.lower().endswith(".gcode"):
             continue
         job = gcode_inventory(raw.decode("utf-8", errors="strict"))
-        job.update(member=member, sha256=sha(raw))
+        job.update(member=member, sha256=sha(raw), source_path=job_members.get(member),
+                   profile_matches=match_job_profiles(job["settings"], chains))
         jobs.append(job)
         for setting in job["settings"]:
             rows.append({**setting, "component": "orca", "section": member,
