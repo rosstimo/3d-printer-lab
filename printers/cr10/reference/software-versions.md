@@ -21,3 +21,7 @@ All eight checkouts reported empty short status except Moonraker (untracked moon
 ## USB evidence
 
 Kernel USB disconnect 2026-12-07 21:51:22 UTC. Re-enumeration of same device 2026-12-09 16:33:18 UTC. VID/PID 1d50:614e, product stm32g0b1xx, manufacturer Klipper, CDC ACM driver. Persistent serial link observed; ttyACM index changed. Physical cause unresolved. No proof firmware mismatch caused disconnection.
+
+## Operator clarification and add-on verification
+
+Operator reports manually switching printer power off when not in use and switching it on after initial discovery on December 9. USB disconnect/reconnect is consistent with this normal power cycle. Readiness after power-on still needs verification. The untracked Moonraker timelapse.py is a symbolic link to moonraker-timelapse/component/timelapse.py; target bytes captured and verified (SHA-256 1e0d9732de69535a62566cb259dbe8061188c871e9ac4b39bccf61310bc0a590).
