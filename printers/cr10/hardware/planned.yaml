@@ -1,3 +1,15 @@
 printer_id: cr10
 inventory_complete: false
-components: []
+components:
+  - id: independent-dual-z
+    goal: independent Z motor control and automatic gantry alignment
+    status: requested, architecture not selected
+    blocker: SKR Mini E3 V3.0 shares one Z driver between two connectors
+    prerequisites: verify screw lead, motor identity, coupling and wiring; select five-driver or compatible multi-MCU architecture
+  - id: filament-sensor-integration
+    component_ref: filament-sensor
+    status: candidate, owned hardware
+  - id: tft-display-integration
+    component_ref: tft-display
+    status: candidate, connected but unconfigured
+
