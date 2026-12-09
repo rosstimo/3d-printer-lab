@@ -23,6 +23,20 @@ class InventoryTests(unittest.TestCase):
         self.assertEqual(rows[-1]["value"], "1.2")
         self.assertFalse(notes)
 
+    def test_saved_mesh_multiline(self):
+        rows, _, notes = cfg_options(
+            "#*# <----- SAVE_CONFIG ----->\n"
+            "#*# DO NOT EDIT THIS BLOCK OR BELOW. The contents are auto-generated.\n"
+            "#*#\n#*# [bed_mesh default]\n#*# points =\n"
+            "#*#     0.1, 0.2\n#*#     0.3, 0.4\n#*# x_count = 2\n")
+        self.assertFalse(notes)
+        self.assertEqual(rows[0]["option"], "points")
+        self.assertEqual(rows[0]["end_line"], 7)
+        self.assertEqual([[float(v) for v in line.split(",")]
+                          for line in rows[0]["value"].splitlines() if line.strip()],
+                         [[0.1, 0.2], [0.3, 0.4]])
+        self.assertEqual(rows[1]["option"], "x_count")
+
     def test_profile_candidates(self):
         def profile(path, **values):
             return path, json.dumps(values).encode()
