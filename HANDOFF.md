@@ -30,3 +30,7 @@ P0 accepted at 8105e4cf8895603241e4c22901851d23793bc6fa. Working branch feature/
 ## Constraints
 
 Public repository. No credentials, serial identifiers, private network details, raw databases, backups or unreviewed evidence. No unattended deployment, package upgrades, SAVE_CONFIG, heating, homing, motion, calibration or firmware flash during acquisition. Ready is software readiness only; hardware inspection and physical verification remain open.
+
+## I2 purchase-history checkpoint
+
+Operator supplied original CR-10 purchase 2017-12-11 (B0716C9RZG), unresolved purchase 2018-03-16 (B0754NNM9G), and BTT kit 2024-05-13 (B0CHMFG9KF). Amazon pages inaccessible; matching third-party kit listing identifies SKR Mini E3 V3.0, BTT Pi V1.2, TFT35 SPI V2.1 and SFS V2.0. Operator confirms Pi and controller in service, TFT connected/unconfigured, sensor disconnected/unconfigured, two lead screws driven together with slight mismatch. Physical revisions pending. Independent Z requested; board has shared Z driver, so architecture evaluation needed. See hardware/purchases.md and hardware/dual-z.md. Do not infer identity of 2018 purchase. I2 still open; no configuration or hardware changes. Confirm screw mismatch type and remaining hardware.
