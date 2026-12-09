@@ -26,3 +26,14 @@ Separate physical constraints, startup defaults, slicer assumptions, emitted com
 - https://www.klipper3d.org/Status_Reference.html
 - https://moonraker.readthedocs.io/en/latest/external_api/printer/
 - https://github.com/OrcaSlicer/OrcaSlicer/wiki
+
+## CR-10 baseline observations (2026-12-09)
+
+The following observations are bounded to the captured configuration and cube G-code, not universal rules for all printers. Verified at pinned Klipper host commit f7e0207c4e82c1961476874aad070b1dfc76667e: [Config_Reference](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/Config_Reference.md), [G-Codes](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/G-Codes.md), [Status_Reference](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/Status_Reference.md), [Bed_Mesh](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/Bed_Mesh.md).
+
+- Loaded settings describe startup configuration/defaults, not subsequent live changes. Use runtime objects for observed effective values. Cube emits PA override but no M204 or SET_VELOCITY_LIMIT. Startup velocity and acceleration are runtime-changeable, not immutable safety limits.
+- Klipper's extrude-only constraints apply to retraction and pure E motion; Orca owns requested explicit retraction moves for this cube. They are not general limits for coordinated extrusion.
+- Bed mesh coordinates refer to probe location; distinguish them from nozzle travel and Orca printable polygon. BED_MESH_CALIBRATE makes a successfully generated mesh active; saved profile existence alone does not prove active compensation. Post-restart active mesh empty.
+- This job owns heater targets, cooling and explicit start/end sequence through emitted commands. Future macro ownership is a policy proposal, not the present configuration. The filament profile owns the explicit PA request for this job. No execution trace is implied by command presence.
+
+See [combined audit](../printers/cr10/config/combined-audit.md) for observed values, source lines and deferred checks. Unused historical profile repair, full option ownership and complete runtime precedence remain open.

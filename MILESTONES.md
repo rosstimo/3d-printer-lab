@@ -1,9 +1,28 @@
 # Milestones
 
-| ID | Status | Evidence |
-|---|---|---|
-| P0 | Ready for review | Initial repository scaffold |
-| I1 | Next | Read-only acquisition and coverage checks not implemented |
-| I2–R1 | Planned | See ROADMAP.md |
+Updated 2026-12-09. See ROADMAP.md for full project scope.
 
-Record acceptance dates, commit IDs, evidence hashes, blockers and remaining unknowns here. A scaffold is not an accepted printer baseline.
+| ID | Status | Evidence / remaining gate |
+|---|---|---|
+| P0 | Accepted | Clean checkout 8105e4cf8895603241e4c22901851d23793bc6fa |
+| I1a | Accepted | FW and CB1 discovery reviewed |
+| I1b | Accepted for selected sources | 865 FW + 36 CB1 + 11 diagnostic files independently verified; 8546 Orca reference files, 1 add-on target verified; historical report 8/8; current build config missing, historical recovered |
+| I1c | Accepted for observed snapshots | All six GET requests and 41/41 objects; pre/post restart comparisons verified; ready at 18:04:12 UTC |
+| I1d | Preliminary audit accepted | Cube profile IDs, PA and mesh commands traced; exact legacy inheritance and complete per-option mapping pending I4 |
+| I1e | Accepted with documented exceptions | Eight checkout identities; installed timelapse symlink; firmware version and historical build; flashed binary identity unproven; two firmware warnings |
+| I1f | Review complete | Five ZIPs, 9459 captured file entries reverified; coverage and exceptions documented |
+| I1g | Accepted, bounded | Operator accepted sanitized acquisition scope and documented exceptions |
+| I2 | Accepted, bounded | Original CR-10, stock hotend/fans, purchase history and configuration-derived hardware recorded; exact revisions and unknown physical ratings retained; no photo survey required; gantry repair deferred |
+| I3 | Accepted, bounded | Pinned upstream-index.md; five hardware and eleven software source references, specific option and API docs verified; exact factory revision and flashed binary identity unproven; unreviewed licenses for materials not redistributed |
+| I4 | Accepted, bounded | 39090 rows, 12/12 tests at a97c3e6; zero reported parser issues, seven mesh rows corrected and 39083 unchanged, 25/25 stored/resolved points agree; exact live inheritance and full unit coverage deferred |
+| A1–A3 | Accepted, bounded | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
+| B1 | Operator accepted | snapshots/2026-12-09-baseline-candidate.md; integration evidenced by merge PR and tag cr10-as-found-2026-12-09 |
+| C1–C5, V1, R1 | Planned | See ROADMAP.md |
+
+## Supporting checkpoints
+
+- Seven synthetic tests passed at bb61931bc6836d2bc3090325087a2400f1b879a8; single-ZIP packaging smoke test accepted.
+- Persistent SQLite backup and inventory independently verified; raw DB private.
+- Operator-reported manual power cycle consistent with kernel USB event. Recovery accepted at tested commit 567eda09bbca78131e7b7e3789491064de096fd5. All five preconditions passed; one restart; ready in 6.12 s. Complete startup config and settings unchanged. Temporary PA and mesh reset; saved mesh retained but inactive. See printers/cr10/maintenance/2026-12-09-recovery.md.
+
+Software readiness and acquisition success do not establish physical hardware correctness, calibration validity or calibration readiness beyond the bounded B1 evidence acceptance.

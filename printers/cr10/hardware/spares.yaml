@@ -1,3 +1,12 @@
 printer_id: cr10
 inventory_complete: false
-components: []
+components:
+  - id: filament-sensor
+    manufacturer: BigTreeTech
+    model: SFS V2.0
+    quantity: 1
+    purchased: '2024-05-13'
+    status: owned, disconnected and unconfigured
+    evidence: operator and matching kit listing; revision pending
+    physical_mounting: null
+
