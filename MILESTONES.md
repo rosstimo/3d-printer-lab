@@ -11,12 +11,12 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 | I1d | Preliminary audit accepted | Cube profile IDs, PA and mesh commands traced; exact legacy inheritance and complete per-option mapping pending I4 |
 | I1e | Accepted with documented exceptions | Eight checkout identities; installed timelapse symlink; firmware version and historical build; flashed binary identity unproven; two firmware warnings |
 | I1f | Review complete | Five ZIPs, 9459 captured file entries reverified; coverage and exceptions documented |
-| I1g | Awaiting operator review | Sanitized acquisition record prepared; bounded exceptions require acceptance |
-| I2 | Bounded inventory ready for review | Original CR-10, stock hotend/fans, purchase history and configuration-derived hardware recorded; exact revisions and unknown physical ratings retained; no photo survey required; gantry repair deferred |
-| I3 | Bounded references ready for review | Pinned upstream-index.md; five hardware and eleven software source references, specific option and API docs verified; exact factory revision and flashed binary identity unproven; unreviewed licenses for materials not redistributed |
-| I4 | Verified for bounded scope; ready for operator acceptance | 39090 rows, 12/12 tests at a97c3e6; zero reported parser issues, seven mesh rows corrected and 39083 unchanged, 25/25 stored/resolved points agree; exact live inheritance and full unit coverage deferred |
-| A1–A3 | Bounded baseline audit ready for acceptance | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
-| B1 | Candidate ready; operator acceptance required | snapshots/2026-12-09-baseline-candidate.md; merge and baseline tag not performed |
+| I1g | Accepted, bounded | Operator accepted sanitized acquisition scope and documented exceptions |
+| I2 | Accepted, bounded | Original CR-10, stock hotend/fans, purchase history and configuration-derived hardware recorded; exact revisions and unknown physical ratings retained; no photo survey required; gantry repair deferred |
+| I3 | Accepted, bounded | Pinned upstream-index.md; five hardware and eleven software source references, specific option and API docs verified; exact factory revision and flashed binary identity unproven; unreviewed licenses for materials not redistributed |
+| I4 | Accepted, bounded | 39090 rows, 12/12 tests at a97c3e6; zero reported parser issues, seven mesh rows corrected and 39083 unchanged, 25/25 stored/resolved points agree; exact live inheritance and full unit coverage deferred |
+| A1–A3 | Accepted, bounded | Combined audit and pinned Klipper semantics; broader ownership, unused profiles, full execution trace and estimator validation deferred |
+| B1 | Operator accepted | snapshots/2026-12-09-baseline-candidate.md; integration evidenced by merge PR and tag cr10-as-found-2026-12-09 |
 | C1–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
@@ -25,4 +25,4 @@ Updated 2026-12-09. See ROADMAP.md for full project scope.
 - Persistent SQLite backup and inventory independently verified; raw DB private.
 - Operator-reported manual power cycle consistent with kernel USB event. Recovery accepted at tested commit 567eda09bbca78131e7b7e3789491064de096fd5. All five preconditions passed; one restart; ready in 6.12 s. Complete startup config and settings unchanged. Temporary PA and mesh reset; saved mesh retained but inactive. See printers/cr10/maintenance/2026-12-09-recovery.md.
 
-Software readiness and acquisition success do not establish physical hardware correctness, calibration validity or B1 baseline acceptance.
+Software readiness and acquisition success do not establish physical hardware correctness, calibration validity or calibration readiness beyond the bounded B1 evidence acceptance.
