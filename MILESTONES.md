@@ -21,13 +21,14 @@ Updated 2026-12-10. See ROADMAP.md for full project scope.
 | C1b | Accepted | Build and SD read-back verified; post-flash eight checks PASS, six evidence members verified, 14 configuration hashes unchanged, host/MCU match and warnings cleared |
 | C1c | Accepted | 10/10 basic function and 6/6 homing/travel operator PASS; retain existing mesh geometry; gantry repair deferred |
 | C1 | Accepted, bounded | 33/33 checks; completion record 2026-12-09-c1-completion.md; extruder verification at suitable temperature deferred to calibration |
-| C2 | Open, calibration settings verified | Two physical checks NOT CHECKED; see calibration/2026-12-10-c2-review.md |
+| C2 | Accepted, bounded | All C2a–C2h accepted; see printers/cr10/calibration/2026-12-10-c2-review.md |
 | C2a | Accepted | Pre-calibration config preservation and idle/readiness verified |
-| C2b | Tuning and persistence verified | Six PID coefficients; steady-state temperature stability NOT CHECKED |
-| C2c | NOT CHECKED | Basic extrusion at operating temperature; temperature stability also outstanding |
+| C2b | Accepted | Six PID coefficients verified; operator reports temperature stability PASS 2026-12-10 |
+| C2c | Accepted, operator observed | Basic extrusion PASS 2026-12-10 |
 | C2d–C2g | Accepted, bounded | Operator tramming; probe range 0.005 mm; saved offset 4.400 mm; mesh 25/25, range 0.4250 mm |
-| C2h | Evidence reviewed | 28 ZIP members, 57 nested config file instances; exactly eight intended option changes; C2 physical gate remains open |
-| C3–C5, V1, R1 | Planned | See ROADMAP.md |
+| C2h | Accepted | 28 ZIP members, 57 nested config file instances; exactly eight intended option changes; subsequent operator physical checks PASS |
+| C3 | Next | Practical motion characterization; assess measurement hardware and current limits before changes |
+| C4–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
 

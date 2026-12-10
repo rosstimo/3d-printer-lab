@@ -1,6 +1,10 @@
 # Handoff
 
-## C2 evidence reviewed (2026-12-10)
+## C2 accepted (2026-12-10)
+
+Operator confirmed PASS for both remaining supervised physical checks (temperature stability and basic extrusion) on 2026-12-10 following the C2 evidence review. All C2a–C2h accepted for their bounded scope. See printers/cr10/calibration/2026-12-10-c2-review.md and its final acceptance addendum. The private evidence ZIP remains immutable; later physical observations are operator reported, not instrumented logs. No further calibration or capture required. Ready for history-preserving C2 integration and FW verification. C3 next: practical motion characterization, assess resonance measurement hardware availability and existing motion constraints before selecting methods. Gantry repair remains deferred; retain per-print mesh and B1 tag. No upgrades or inventory recapture.
+
+## C2 evidence reviewed (2026-12-10, historical checkpoint)
 
 C2 calibration settings and evidence technically verified; see printers/cr10/calibration/2026-12-10-c2-review.md. All 28 ZIP members and 57 nested configuration file instances verified, exact eight explicit/resolved changes, saved mesh 25/25 matches console (range 0.4250 vs 0.5375 mm). PID and Z offset manually saved in owning included controller config after SAVE_CONFIG conflicts; mesh normal save. Probe range 0.005 mm. Clean FW evidence commit 3b2b560a90237538184e5cc532f274053ca3680b. Operator results explicitly NOT CHECKED for temperature stability and basic extrusion. C2 remains open for these two supervised checks or explicit bounded deferral; no repeat calibration or evidence ZIP needed if checks pass without config changes. No merge yet. Keep gantry repair deferred, per-print mesh and immutable B1. No inventory or upgrade.
 
