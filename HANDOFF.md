@@ -1,5 +1,9 @@
 # Handoff
 
+## C2 evidence reviewed (2026-12-10)
+
+C2 calibration settings and evidence technically verified; see printers/cr10/calibration/2026-12-10-c2-review.md. All 28 ZIP members and 57 nested configuration file instances verified, exact eight explicit/resolved changes, saved mesh 25/25 matches console (range 0.4250 vs 0.5375 mm). PID and Z offset manually saved in owning included controller config after SAVE_CONFIG conflicts; mesh normal save. Probe range 0.005 mm. Clean FW evidence commit 3b2b560a90237538184e5cc532f274053ca3680b. Operator results explicitly NOT CHECKED for temperature stability and basic extrusion. C2 remains open for these two supervised checks or explicit bounded deferral; no repeat calibration or evidence ZIP needed if checks pass without config changes. No merge yet. Keep gantry repair deferred, per-print mesh and immutable B1. No inventory or upgrade.
+
 ## C2 initiation (2026-12-09)
 
 Main confirmed at 0bea0ab3e3e74625167930fcd7038e7feee1ca0d; C1 accepted 33/33 and merged. Annotated B1 tag independently resolves to 53293778abcfebf09fac78cd78ddf09e8e55349d, unchanged. C2 started on feature/c2-thermal-surface. Follow procedures/calibration/c2-thermal-surface.md and private copy of c2-observations.md. First run tools/capture_c2.sh on FW for before stage; no printer writes. After successful preservation, supervised Mainsail thermal PID 210/60 (prior PLA+ job), basic warm extrusion, manual tramming, ten-sample probe repeatability, Z offset and full default mesh. Verify each deliberate save, capture thermal/offset/after, review one ZIP. Capture helper not yet tested on FW/CB1; no calibration performed. Keep existing per-print mesh, travel/offset geometry (except calibrated Z offset), firmware and slicer; gantry repair deferred. No inventory recapture or upgrades. Operator controls all physical actions.

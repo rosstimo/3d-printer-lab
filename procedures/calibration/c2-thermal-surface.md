@@ -8,6 +8,10 @@ On FW run tools/capture_c2.sh with explicit SSH target, private run name and bef
 
 Verify build surface secure, clean, unobstructed; nozzle/probe secure; no obvious wiring damage, skew or binding since C1. Do not continue if anything safety-critical fails. Remain at the printer with physical power cutoff accessible. Use Mainsail emergency stop or physical cutoff if motion, temperature or wiring becomes unsafe; do not bypass protections. No unattended heating or moves. Confirm filament/material appropriate for the selected temperatures and normal hotend cooling fan operation.
 
+## Configuration ownership (verified during C2)
+
+On this CR-10, heater PID and BLTouch z_offset are defined in SKR-mini-E3-V3.0-klipper.cfg. SAVE_CONFIG rejects those pending values as conflicts with included values. For these calibrations, record the successful console results, turn heaters off, manually edit only the existing coefficients or z_offset in the owning included file in Mainsail, and Save & Restart. Preserve prior values in the private backup (comments optional). Verify loaded values and no pending changes. Do not duplicate sections or move configuration ownership. The default mesh is owned by printer.cfg autosave and normal SAVE_CONFIG works for it. This machine-specific workflow supersedes generic SAVE_CONFIG instructions below for PID and Z offset. Do not automatically save or discard unrelated pending values.
+
 ## C2b: thermal control
 
 The captured baseline PLA+ job used 210 C nozzle and 60 C bed; use those targets if this material and hardware remain appropriate. Keep nozzle away from bed; remove any hanging filament safely. Part cooling fan off for a consistent initial tune, normal hotend heatsink fan functioning. Run these separately in Mainsail console; wait for each to complete, check the temperature graph and copy each PID result to observations. Never issue both simultaneously.
