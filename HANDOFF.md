@@ -1,5 +1,9 @@
 # Handoff
 
+## C3 Y-axis evidence recovered (2026-12-11)
+
+Nine private ZIP payloads verified; all three Y resonance sweeps usable, dominant modes 27.7–27.8 and 61.4–61.5 Hz; Y sensor acquisition complete. Eight mechanical stages recovered from console after overwritten terminal log. Automated endstop baseline range one microstep; at 150 mm/s, net discrepancies 0–6 microsteps through 2000 mm/s², 187/384/512 at 3000/4000/5000 respectively. Substantial lost-motion onset bracketed between 2000 and 3000; smaller errors remain above baseline. Velocity above 150 not tested. See printers/cr10/calibration/2026-12-11-c3-y-review.md. Move IMU to X, extended sweep and X mechanical characterization next; optional Y velocity checks require no sensor. Confirm shaper fits with pinned installed module, reconcile Orca, preserve boot/config files and C2 settings, retain per-print mesh, defer gantry repair. No permanent motion settings accepted. Use unique timestamped logs and package even on failure.
+
 ## C3a before evidence reviewed (2026-12-11)
 
 Before capture accepted technically at clean FW 0cbc826666ca011dc852c470567a45a8eb3e3d39. All six ZIP payloads and 15 nested config members independently verified; known C2 coefficients, offset and 25 mesh points match. Current firmware/runtime 100 mm/s, 500 mm/s², SCV 5, minimum cruise ratio 0.5; no sensor or shaper configured. Operator supplied photos of GY-521 breakout, likely MPU-6050 (chip identity not verified); pinned Klipper mpu9250 driver supports it. Three I2C device nodes alone do not establish an external bus; BTT documentation describes three internal buses before enabling external i2c0. Next focused read-only host MCU, adapter mapping, overlay and dependency check; no bus scan, wiring or changes until identified. Orca live observations and mechanical checks remain open; observation template is blank. See printers/cr10/calibration/2026-12-11-c3a-review.md. Gantry repair deferred; per-print mesh retained.
