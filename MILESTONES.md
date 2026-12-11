@@ -29,7 +29,7 @@ Updated 2026-12-11. See ROADMAP.md for full project scope.
 | C2h | Accepted | 28 ZIP members, 57 nested config file instances; exactly eight intended option changes; subsequent operator physical checks PASS |
 | C3 | In progress | C3a focused baseline and sensor assessment first; procedure c3-motion.md |
 | C3a | Partial PASS | Before ZIP and known C2 settings verified; GY-521 candidate identified; external bus/host MCU, live Orca and mechanical observations open |
-| C3b | In progress | X 13/13 accepted through 250/5000; Y substantial lost motion at 150/3000 and above; modest-acceleration velocity ladder remains |
+| C3b | Accepted, bounded | X 13/13 through 250/5000; Y velocity 5/5 through 250/1500, noise at 200–250; substantial Y lost motion at 150/3000 and above; short-duration net-position checks only |
 | C3c | In progress | All five sweeps and individual installed fits reviewed; acquisition complete, joint fit and selection remain |
 | C3d | Planned | Deliberate configuration selection and final evidence review |
 | C4–C5, V1, R1 | Planned | See ROADMAP.md |
