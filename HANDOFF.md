@@ -1,5 +1,9 @@
 # Handoff
 
+## C3a before evidence reviewed (2026-12-11)
+
+Before capture accepted technically at clean FW 0cbc826666ca011dc852c470567a45a8eb3e3d39. All six ZIP payloads and 15 nested config members independently verified; known C2 coefficients, offset and 25 mesh points match. Current firmware/runtime 100 mm/s, 500 mm/s², SCV 5, minimum cruise ratio 0.5; no sensor or shaper configured. Operator supplied photos of GY-521 breakout, likely MPU-6050 (chip identity not verified); pinned Klipper mpu9250 driver supports it. Three I2C device nodes alone do not establish an external bus; BTT documentation describes three internal buses before enabling external i2c0. Next focused read-only host MCU, adapter mapping, overlay and dependency check; no bus scan, wiring or changes until identified. Orca live observations and mechanical checks remain open; observation template is blank. See printers/cr10/calibration/2026-12-11-c3a-review.md. Gantry repair deferred; per-print mesh retained.
+
 ## C3 initiation (2026-12-11)
 
 C2 fully accepted and merged at 0ee7e19047651c628815169568bd5104fa92673f; operator confirms FW synchronization, integrated tree, B1 tag and branch cleanup PASS. C3 started on feature/c3-motion-characterization. Follow procedures/calibration/c3-motion.md and private c3-observations.md. Historical Klipper 100 mm/s and 500 mm/s² vs Orca travel 150 mm/s, no job acceleration overrides. First checkpoint focused read-only before capture, current Orca motion settings and owned sensor identification; no new inventory. Capture helper derived from C2, not yet tested on FW/CB1. No printer movement or configuration changes performed. Keep per-print mesh, C2 settings and gantry repair deferred. Candidate test envelope is unvalidated, no sensor purchase or software upgrade required. Use one ZIP per checkpoint and thunar on FW.

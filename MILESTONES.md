@@ -28,7 +28,7 @@ Updated 2026-12-11. See ROADMAP.md for full project scope.
 | C2d–C2g | Accepted, bounded | Operator tramming; probe range 0.005 mm; saved offset 4.400 mm; mesh 25/25, range 0.4250 mm |
 | C2h | Accepted | 28 ZIP members, 57 nested config file instances; exactly eight intended option changes; subsequent operator physical checks PASS |
 | C3 | In progress | C3a focused baseline and sensor assessment first; procedure c3-motion.md |
-| C3a | Open | Verify read-only preservation, loaded/runtime settings and active Orca motion intent; identify available sensor |
+| C3a | Partial PASS | Before ZIP and known C2 settings verified; GY-521 candidate identified; external bus/host MCU, live Orca and mechanical observations open |
 | C3b | Planned | Supervised bounded motion checks and candidate limits |
 | C3c | Planned | Measured resonance/shaping or justified deferral |
 | C3d | Planned | Deliberate configuration selection and final evidence review |
