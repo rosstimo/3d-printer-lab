@@ -1,5 +1,9 @@
 # Handoff
 
+## C3 X-axis evidence accepted (2026-12-11)
+
+All eight X ZIP payloads verified; all 13 mechanical stages operator accepted, 18/18 reference counts corroborated by console, max absolute net error one microstep, final cumulative zero. X demonstrated 250 mm/s at 5000 mm/s²; not failure threshold. Y remains limiting. Extended X CSV valid, all five individual installed fitter results reviewed. Sensor acquisition finished. See printers/cr10/calibration/2026-12-11-c3-x-review.md. Next focused Y higher-velocity ladder at modest acceleration, joint shaper fits, Orca and deliberate config reconciliation, final print. FW evidence still at 6441f8b8; synchronize branch when convenient. No persistent motion changes yet; retain C2 and per-print mesh, gantry repair deferred.
+
 ## C3 Y-axis evidence recovered (2026-12-11)
 
 Nine private ZIP payloads verified; all three Y resonance sweeps usable, dominant modes 27.7–27.8 and 61.4–61.5 Hz; Y sensor acquisition complete. Eight mechanical stages recovered from console after overwritten terminal log. Automated endstop baseline range one microstep; at 150 mm/s, net discrepancies 0–6 microsteps through 2000 mm/s², 187/384/512 at 3000/4000/5000 respectively. Substantial lost-motion onset bracketed between 2000 and 3000; smaller errors remain above baseline. Velocity above 150 not tested. See printers/cr10/calibration/2026-12-11-c3-y-review.md. Move IMU to X, extended sweep and X mechanical characterization next; optional Y velocity checks require no sensor. Confirm shaper fits with pinned installed module, reconcile Orca, preserve boot/config files and C2 settings, retain per-print mesh, defer gantry repair. No permanent motion settings accepted. Use unique timestamped logs and package even on failure.
