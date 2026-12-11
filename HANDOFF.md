@@ -1,5 +1,9 @@
 # Handoff
 
+## C3 initiation (2026-12-11)
+
+C2 fully accepted and merged at 0ee7e19047651c628815169568bd5104fa92673f; operator confirms FW synchronization, integrated tree, B1 tag and branch cleanup PASS. C3 started on feature/c3-motion-characterization. Follow procedures/calibration/c3-motion.md and private c3-observations.md. Historical Klipper 100 mm/s and 500 mm/s² vs Orca travel 150 mm/s, no job acceleration overrides. First checkpoint focused read-only before capture, current Orca motion settings and owned sensor identification; no new inventory. Capture helper derived from C2, not yet tested on FW/CB1. No printer movement or configuration changes performed. Keep per-print mesh, C2 settings and gantry repair deferred. Candidate test envelope is unvalidated, no sensor purchase or software upgrade required. Use one ZIP per checkpoint and thunar on FW.
+
 ## C2 accepted (2026-12-10)
 
 Operator confirmed PASS for both remaining supervised physical checks (temperature stability and basic extrusion) on 2026-12-10 following the C2 evidence review. All C2a–C2h accepted for their bounded scope. See printers/cr10/calibration/2026-12-10-c2-review.md and its final acceptance addendum. The private evidence ZIP remains immutable; later physical observations are operator reported, not instrumented logs. No further calibration or capture required. Ready for history-preserving C2 integration and FW verification. C3 next: practical motion characterization, assess resonance measurement hardware availability and existing motion constraints before selecting methods. Gantry repair remains deferred; retain per-print mesh and B1 tag. No upgrades or inventory recapture.
