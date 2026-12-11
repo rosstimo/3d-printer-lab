@@ -1,5 +1,9 @@
 # Handoff
 
+## C3 mechanical characterization complete (2026-12-11)
+
+Final Y velocity ladder all five stages accepted through 250 mm/s at 1500 mm/s²; max net discrepancy 1 microstep, final cumulative zero, baseline range 9. Noise at 200–250 mm/s without substantial net loss. See printers/cr10/calibration/2026-12-11-c3-y-velocity-review.md. Mechanical and sensor acquisition complete for bounded C3; no more stress tests needed. X 250/5000, Y substantial lost motion onset between 2000 and 3000 at 150 mm/s. Proposed initial daily 150/1000 subject to joint shaper fit and print; retain SCV5, minimum cruise ratio 0.5, Z limits, C2, per-print mesh, gantry deferred. Next joint X/Y fits, current Orca profile, final config evidence and verification print. No permanent motion settings applied. FW captures still clean at 6441f8b8; sync feature before final capture.
+
 ## C3 X-axis evidence accepted (2026-12-11)
 
 All eight X ZIP payloads verified; all 13 mechanical stages operator accepted, 18/18 reference counts corroborated by console, max absolute net error one microstep, final cumulative zero. X demonstrated 250 mm/s at 5000 mm/s²; not failure threshold. Y remains limiting. Extended X CSV valid, all five individual installed fitter results reviewed. Sensor acquisition finished. See printers/cr10/calibration/2026-12-11-c3-x-review.md. Next focused Y higher-velocity ladder at modest acceleration, joint shaper fits, Orca and deliberate config reconciliation, final print. FW evidence still at 6441f8b8; synchronize branch when convenient. No persistent motion changes yet; retain C2 and per-print mesh, gantry repair deferred.
