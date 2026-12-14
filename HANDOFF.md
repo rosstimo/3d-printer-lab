@@ -1,5 +1,9 @@
 # Handoff
 
+## C4 initiation (2026-12-14)
+
+Operator confirms C3 fully merged at 45662953a0040bd0f13b53501b2bfc05b9b13e47; FW sync, integrated tree, B1 tag and branch cleanup PASS. C4 started on feature/c4-extrusion-calibration. Follow procedures/calibration/c4-extrusion.md and private c4-observations.md. First focused read-only before capture and preserve active Orca native presets and effective G-code; no printer changes. Historical rotation distance 33.5, C3 derived E-only 39.912162/266.081080, flow 1.035, PA 0.569, 9 mm³/s; historical retraction 2/60/40, verify current. Review before deliberate feed calibration, then Orca material tests. Keep C2/C3, per-print full mesh and deferred gantry/banding/preset/macro work. Capture helper adapted from C3, FW/CB1 execution not yet tested. No physical calibration or settings changes yet. One private ZIP per review.
+
 ## C3 accepted (2026-12-14)
 
 Operator approved C3 in full following final technical review. All physical and evidence gates accepted for the documented bounded scope. Final ZIP, nested archive members, configuration deltas and G-code identity rechecked. See printers/cr10/calibration/2026-12-14-c3-final-review.md. Integrate with a history-preserving merge; verify synchronized FW content and original B1 tag before feature branch cleanup. Next C4 extrusion calibration; review derived extrude-only limits, rotation distance, filament flow, pressure advance, retraction and volumetric flow in practical order. Keep C3 shapers and motion limits, C2 settings and full per-print mesh; gantry drift, residual banding, preset consolidation and macro migration deferred. No further C3 capture or tests required.
