@@ -30,3 +30,7 @@ Choose firmware velocity and acceleration at or below practical mechanical and s
 - [Klipper Resonance Compensation](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/Resonance_Compensation.md)
 - [Klipper G-Codes](https://github.com/Klipper3d/klipper/blob/f7e0207c4e82c1961476874aad070b1dfc76667e/docs/G-Codes.md)
 - [BTT Pi reference](https://github.com/bigtreetech/BTT-Pi/tree/c4f8f6b054862cfda1bb49858676095339fea2f8)
+
+## As-executed addendum (2026-12-14)
+
+Operator deliberately expanded the original conservative ladder to supervised boundary characterization, with five 200 mm round trips per stage and single-axis endstop rehoming/GET_POSITION MCU counts before and after stages. See the X, Y and Y velocity evidence reviews; net positioning checks do not exclude cancelling errors, and the initial Y run deliberately went beyond the eventual practical limits. Future tests should stop on substantial discrepancy, not repeat known failed combinations. GY-521 MPU-6050 on BTT Pi external I2C0 with 400 kHz device-tree overlay was the available sensor; no purchase or upgrades. Five sweeps and installed joint fits selected X EI 89.8 Hz and Y 3HUMP_EI 49.4 Hz; 150/1000 daily limits, SCV/minimum cruise/Z retained. See final review for actual configuration diff, derived extrude-only limits, G-code and print history, mesh preservation and bounded acceptance limitations. Original procedure above retained as planning record rather than silently rewritten.
