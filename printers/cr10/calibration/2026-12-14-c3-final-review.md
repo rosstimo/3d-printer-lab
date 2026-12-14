@@ -39,3 +39,7 @@ Mean print duration 2085.534 to 1896.179 seconds, reduction 189.355 s (9.079%); 
 ## Pending mesh and deferred work
 
 Initial after capture correctly stopped on pending SAVE_CONFIG, only bed_mesh default. Preserved separate status snapshot, operator restarted rather than saving. Pending 25-point mesh min -0.5075, max 0.7125, range 1.220 mm; accepted C2 saved range 0.425. Pronounced X-direction slope consistent with reported gantry drift, not proof of cause or controlled comparison. Final saved 25-point mesh identical to before. Per-print mesh retained; defer gantry repair, residual vertical artifacts, preset consolidation and start/end macro migration. Proceed to C4 extrusion calibration after acceptance and merge. No raw files or private identifiers redistributed.
+
+## Operator acceptance (2026-12-14)
+
+Operator approved full bounded C3 acceptance following the final evidence review. Final package integrity, nested archive members, six explicit and fourteen resolved differences and retained G-code identity rechecked. All C3 gates accepted with the limitations above. No further testing or configuration changes required. Integrate by history-preserving merge; FW must verify integrated content, original baseline tag and clean checkout before branch cleanup. C4 next.
