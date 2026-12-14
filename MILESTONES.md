@@ -1,6 +1,6 @@
 # Milestones
 
-Updated 2026-12-11. See ROADMAP.md for full project scope.
+Updated 2026-12-14. See ROADMAP.md for full project scope.
 
 | ID | Status | Evidence / remaining gate |
 |---|---|---|
@@ -27,11 +27,11 @@ Updated 2026-12-11. See ROADMAP.md for full project scope.
 | C2c | Accepted, operator observed | Basic extrusion PASS 2026-12-10 |
 | C2d–C2g | Accepted, bounded | Operator tramming; probe range 0.005 mm; saved offset 4.400 mm; mesh 25/25, range 0.4250 mm |
 | C2h | Accepted | 28 ZIP members, 57 nested config file instances; exactly eight intended option changes; subsequent operator physical checks PASS |
-| C3 | In progress | C3a focused baseline and sensor assessment first; procedure c3-motion.md |
-| C3a | Partial PASS | Before ZIP and known C2 settings verified; GY-521 candidate identified; external bus/host MCU, live Orca and mechanical observations open |
+| C3 | Technical review PASS | Final review 2026-12-14-c3-final-review.md; operator acceptance and merge pending |
+| C3a | Accepted, bounded | Before capture and C2 preserved; MPU-6050 integrated over host I2C, five valid sweeps; exported Orca job checked; full inspection checklist and exact live inheritance not established |
 | C3b | Accepted, bounded | X 13/13 through 250/5000; Y velocity 5/5 through 250/1500, noise at 200–250; substantial Y lost motion at 150/3000 and above; short-duration net-position checks only |
-| C3c | In progress | All five sweeps and individual installed fits reviewed; acquisition complete, joint fit and selection remain |
-| C3d | Planned | Deliberate configuration selection and final evidence review |
+| C3c | Accepted, bounded | Joint installed fits X EI 89.8 Hz and Y 3HUMP_EI 49.4 Hz; sensor inactive, boot artifacts retained |
+| C3d | Technical review PASS | 17 ZIP payloads, 31 nested files, six explicit intended changes, fourteen resolved explained; C2 unchanged, cube quality improved and mean print duration reduced 9.079%; operator acceptance pending |
 | C4–C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints
