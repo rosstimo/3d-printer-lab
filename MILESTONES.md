@@ -33,8 +33,9 @@ Updated 2026-12-14. See ROADMAP.md for full project scope.
 | C3c | Accepted, bounded | Joint installed fits X EI 89.8 Hz and Y 3HUMP_EI 49.4 Hz; sensor inactive, boot artifacts retained |
 | C3d | Accepted, bounded | 17 ZIP payloads, 31 nested files, six explicit intended changes, fourteen resolved explained; C2 unchanged, cube quality improved and mean print duration reduced 9.079%; operator accepted |
 | C4 | Active | Focused preservation, feed calibration, material tests and final review |
-| C4a | Pending | Read-only startup/runtime and private native Orca originals |
-| C4b–C4e | Planned | Feed, E-only limits, material settings, final evidence |
+| C4a | Technical PASS, bounded | 20 payloads, 16 config files byte-identical to C3, 161 explicit/369 resolved options unchanged, native active presets and effective job preserved; 12/12 tests |
+| C4b | Next | Supervised slow feed measurement; no changes yet |
+| C4c–C4e | Planned | E-only limits, material settings, final evidence |
 | C5, V1, R1 | Planned | See ROADMAP.md |
 
 ## Supporting checkpoints

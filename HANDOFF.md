@@ -1,5 +1,9 @@
 # Handoff
 
+## C4a technical review PASS (2026-12-14)
+
+Private C4a ZIP reviewed at clean FW b4cd6efb2dfeed02756aec626960ff71a281b9ad, 20/20 outer payloads verified, 12/12 offline tests. All 16 configuration files and complete explicit/resolved dictionaries identical to accepted C3 final. Native active Orca presets and relevant parents preserved; 3MF/G-code focused settings agree, full mesh retained. See printers/cr10/calibration/2026-12-14-c4a-review.md. No further capture required; observations worksheet blank, physical spool/feed checks pending. Next supervised C4b two 50 mm feeds at 210 C and F60, no automatic changes; assess rotation distance before C4c. Keep C2/C3 and deferred work. Documentation-only checkpoint.
+
 ## C4 initiation (2026-12-14)
 
 Operator confirms C3 fully merged at 45662953a0040bd0f13b53501b2bfc05b9b13e47; FW sync, integrated tree, B1 tag and branch cleanup PASS. C4 started on feature/c4-extrusion-calibration. Follow procedures/calibration/c4-extrusion.md and private c4-observations.md. First focused read-only before capture and preserve active Orca native presets and effective G-code; no printer changes. Historical rotation distance 33.5, C3 derived E-only 39.912162/266.081080, flow 1.035, PA 0.569, 9 mm³/s; historical retraction 2/60/40, verify current. Review before deliberate feed calibration, then Orca material tests. Keep C2/C3, per-print full mesh and deferred gantry/banding/preset/macro work. Capture helper adapted from C3, FW/CB1 execution not yet tested. No physical calibration or settings changes yet. One private ZIP per review.
